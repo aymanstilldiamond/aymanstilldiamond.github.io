@@ -1,21 +1,41 @@
 {
-  "fetchedAt": "2026-11-29T07:20:00.097Z",
+  "fetchedAt": "2026-12-01T06:07:56.503Z",
   "ddragonVersion": "16.23.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 320,
+      "level": 321,
       "profileIconId": 6792,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
         "lp": 0,
-        "wins": 293,
-        "losses": 273,
+        "wins": 294,
+        "losses": 274,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5689735975",
+          "endedAt": 1796102201879,
+          "durationSec": 1376,
+          "champion": "Shyvana",
+          "win": false,
+          "kills": 5,
+          "deaths": 7,
+          "assists": 7
+        },
+        {
+          "id": "NA1_5689709985",
+          "endedAt": 1796100566853,
+          "durationSec": 1685,
+          "champion": "Shyvana",
+          "win": true,
+          "kills": 10,
+          "deaths": 2,
+          "assists": 15
+        },
         {
           "id": "NA1_5687646985",
           "endedAt": 1795819720166,
@@ -45,26 +65,6 @@
           "kills": 1,
           "deaths": 4,
           "assists": 3
-        },
-        {
-          "id": "NA1_5686653821",
-          "endedAt": 1795661360879,
-          "durationSec": 1586,
-          "champion": "Jax",
-          "win": false,
-          "kills": 1,
-          "deaths": 6,
-          "assists": 0
-        },
-        {
-          "id": "NA1_5686487928",
-          "endedAt": 1795643309521,
-          "durationSec": 1836,
-          "champion": "Yone",
-          "win": true,
-          "kills": 10,
-          "deaths": 2,
-          "assists": 5
         }
       ]
     },
