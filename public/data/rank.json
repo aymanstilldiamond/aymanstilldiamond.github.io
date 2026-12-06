@@ -1,21 +1,31 @@
 {
-  "fetchedAt": "2026-12-05T11:51:26.215Z",
+  "fetchedAt": "2026-12-06T10:18:49.256Z",
   "ddragonVersion": "16.23.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 321,
+      "level": 322,
       "profileIconId": 6792,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 0,
-        "wins": 294,
+        "lp": 18,
+        "wins": 295,
         "losses": 274,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5692854027",
+          "endedAt": 1796524080016,
+          "durationSec": 2083,
+          "champion": "Viego",
+          "win": true,
+          "kills": 22,
+          "deaths": 4,
+          "assists": 4
+        },
         {
           "id": "NA1_5689735975",
           "endedAt": 1796102201879,
@@ -55,31 +65,21 @@
           "kills": 9,
           "deaths": 1,
           "assists": 9
-        },
-        {
-          "id": "NA1_5686667584",
-          "endedAt": 1795662643529,
-          "durationSec": 928,
-          "champion": "Jax",
-          "win": false,
-          "kills": 1,
-          "deaths": 4,
-          "assists": 3
         }
       ]
     },
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 193,
+      "level": 194,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 13,
-        "wins": 174,
+        "lp": 32,
+        "wins": 175,
         "losses": 172,
-        "hotStreak": false
+        "hotStreak": true
       },
       "recent": []
     }
