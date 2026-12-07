@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T01:10:50.921Z",
+  "fetchedAt": "2026-12-07T09:50:38.317Z",
   "ddragonVersion": "16.23.1",
   "players": {
     "ayman": {
@@ -10,12 +10,32 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 18,
+        "lp": 0,
         "wins": 295,
-        "losses": 274,
+        "losses": 275,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5693939522",
+          "endedAt": 1796632655607,
+          "durationSec": 2216,
+          "champion": "Viego",
+          "win": false,
+          "kills": 11,
+          "deaths": 5,
+          "assists": 3
+        },
+        {
+          "id": "NA1_5693934624",
+          "endedAt": 1796630080766,
+          "durationSec": 65,
+          "champion": "Viego",
+          "win": true,
+          "kills": 0,
+          "deaths": 0,
+          "assists": 0
+        },
         {
           "id": "NA1_5692854027",
           "endedAt": 1796524080016,
@@ -45,26 +65,6 @@
           "kills": 10,
           "deaths": 2,
           "assists": 15
-        },
-        {
-          "id": "NA1_5687646985",
-          "endedAt": 1795819720166,
-          "durationSec": 2713,
-          "champion": "Graves",
-          "win": false,
-          "kills": 12,
-          "deaths": 6,
-          "assists": 6
-        },
-        {
-          "id": "NA1_5687634077",
-          "endedAt": 1795816510060,
-          "durationSec": 1109,
-          "champion": "Graves",
-          "win": true,
-          "kills": 9,
-          "deaths": 1,
-          "assists": 9
         }
       ]
     },
@@ -76,10 +76,10 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 88,
+        "lp": 66,
         "wins": 177,
-        "losses": 172,
-        "hotStreak": true
+        "losses": 173,
+        "hotStreak": false
       },
       "recent": []
     }
