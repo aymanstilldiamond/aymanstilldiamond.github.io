@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T23:48:12.958Z",
+  "fetchedAt": "2026-12-08T10:53:46.752Z",
   "ddragonVersion": "16.23.1",
   "players": {
     "ayman": {
@@ -8,14 +8,24 @@
       "level": 322,
       "profileIconId": 6792,
       "solo": {
-        "tier": "DIAMOND",
-        "rank": "IV",
-        "lp": 0,
+        "tier": "EMERALD",
+        "rank": "I",
+        "lp": 50,
         "wins": 295,
-        "losses": 275,
+        "losses": 276,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5694478910",
+          "endedAt": 1796706362407,
+          "durationSec": 1706,
+          "champion": "Vladimir",
+          "win": false,
+          "kills": 2,
+          "deaths": 3,
+          "assists": 1
+        },
         {
           "id": "NA1_5693939522",
           "endedAt": 1796632655607,
@@ -55,16 +65,6 @@
           "kills": 5,
           "deaths": 7,
           "assists": 7
-        },
-        {
-          "id": "NA1_5689709985",
-          "endedAt": 1796100566853,
-          "durationSec": 1685,
-          "champion": "Shyvana",
-          "win": true,
-          "kills": 10,
-          "deaths": 2,
-          "assists": 15
         }
       ]
     },
@@ -76,8 +76,8 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 41,
-        "wins": 178,
+        "lp": 60,
+        "wins": 179,
         "losses": 175,
         "hotStreak": false
       },
