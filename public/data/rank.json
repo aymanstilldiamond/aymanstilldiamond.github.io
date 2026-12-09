@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T22:21:59.982Z",
+  "fetchedAt": "2026-12-09T07:08:59.464Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -71,14 +71,14 @@
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 195,
+      "level": 196,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 17,
-        "wins": 179,
-        "losses": 177,
+        "lp": 51,
+        "wins": 182,
+        "losses": 178,
         "hotStreak": false
       },
       "recent": []
