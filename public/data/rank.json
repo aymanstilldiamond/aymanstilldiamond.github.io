@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T04:23:01.514Z",
+  "fetchedAt": "2026-12-12T11:30:19.480Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,32 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "I",
-        "lp": 50,
-        "wins": 295,
+        "lp": 88,
+        "wins": 297,
         "losses": 276,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5696788667",
+          "endedAt": 1797032903512,
+          "durationSec": 2068,
+          "champion": "MonkeyKing",
+          "win": true,
+          "kills": 12,
+          "deaths": 9,
+          "assists": 7
+        },
+        {
+          "id": "NA1_5696763602",
+          "endedAt": 1797030020356,
+          "durationSec": 1896,
+          "champion": "MonkeyKing",
+          "win": true,
+          "kills": 8,
+          "deaths": 6,
+          "assists": 3
+        },
         {
           "id": "NA1_5694478910",
           "endedAt": 1796706362407,
@@ -45,40 +65,20 @@
           "kills": 0,
           "deaths": 0,
           "assists": 0
-        },
-        {
-          "id": "NA1_5692854027",
-          "endedAt": 1796524080016,
-          "durationSec": 2083,
-          "champion": "Viego",
-          "win": true,
-          "kills": 22,
-          "deaths": 4,
-          "assists": 4
-        },
-        {
-          "id": "NA1_5689735975",
-          "endedAt": 1796102201879,
-          "durationSec": 1376,
-          "champion": "Shyvana",
-          "win": false,
-          "kills": 5,
-          "deaths": 7,
-          "assists": 7
         }
       ]
     },
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 196,
+      "level": 197,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 26,
-        "wins": 184,
-        "losses": 181,
+        "lp": 37,
+        "wins": 187,
+        "losses": 184,
         "hotStreak": false
       },
       "recent": []
