@@ -1,84 +1,84 @@
 {
-  "fetchedAt": "2026-12-12T11:30:19.480Z",
+  "fetchedAt": "2026-12-13T03:18:25.800Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 322,
+      "level": 323,
       "profileIconId": 6792,
       "solo": {
-        "tier": "EMERALD",
-        "rank": "I",
-        "lp": 88,
-        "wins": 297,
-        "losses": 276,
+        "tier": "DIAMOND",
+        "rank": "IV",
+        "lp": 24,
+        "wins": 301,
+        "losses": 278,
         "hotStreak": false
       },
       "recent": [
         {
-          "id": "NA1_5696788667",
-          "endedAt": 1797032903512,
-          "durationSec": 2068,
-          "champion": "MonkeyKing",
-          "win": true,
-          "kills": 12,
-          "deaths": 9,
-          "assists": 7
+          "id": "NA1_5697495522",
+          "endedAt": 1797121812335,
+          "durationSec": 2298,
+          "champion": "XinZhao",
+          "win": false,
+          "kills": 14,
+          "deaths": 8,
+          "assists": 13
         },
         {
-          "id": "NA1_5696763602",
-          "endedAt": 1797030020356,
-          "durationSec": 1896,
-          "champion": "MonkeyKing",
+          "id": "NA1_5697470529",
+          "endedAt": 1797119081535,
+          "durationSec": 2060,
+          "champion": "Viego",
           "win": true,
           "kills": 8,
           "deaths": 6,
-          "assists": 3
+          "assists": 14
         },
         {
-          "id": "NA1_5694478910",
-          "endedAt": 1796706362407,
-          "durationSec": 1706,
-          "champion": "Vladimir",
-          "win": false,
-          "kills": 2,
-          "deaths": 3,
-          "assists": 1
+          "id": "NA1_5697456070",
+          "endedAt": 1797116609721,
+          "durationSec": 1705,
+          "champion": "Shyvana",
+          "win": true,
+          "kills": 7,
+          "deaths": 6,
+          "assists": 7
         },
         {
-          "id": "NA1_5693939522",
-          "endedAt": 1796632655607,
-          "durationSec": 2216,
-          "champion": "Viego",
-          "win": false,
-          "kills": 11,
-          "deaths": 5,
-          "assists": 3
-        },
-        {
-          "id": "NA1_5693934624",
-          "endedAt": 1796630080766,
-          "durationSec": 65,
+          "id": "NA1_5697426724",
+          "endedAt": 1797114230231,
+          "durationSec": 1659,
           "champion": "Viego",
           "win": true,
-          "kills": 0,
-          "deaths": 0,
-          "assists": 0
+          "kills": 13,
+          "deaths": 3,
+          "assists": 5
+        },
+        {
+          "id": "NA1_5697313361",
+          "endedAt": 1797099990350,
+          "durationSec": 2103,
+          "champion": "Nocturne",
+          "win": true,
+          "kills": 7,
+          "deaths": 3,
+          "assists": 12
         }
       ]
     },
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 197,
+      "level": 198,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 37,
-        "wins": 187,
-        "losses": 184,
+        "lp": 72,
+        "wins": 192,
+        "losses": 187,
         "hotStreak": false
       },
       "recent": []
