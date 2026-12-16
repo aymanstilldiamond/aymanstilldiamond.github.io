@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T01:35:03.716Z",
+  "fetchedAt": "2026-12-16T12:53:13.484Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -11,11 +11,31 @@
         "tier": "DIAMOND",
         "rank": "IV",
         "lp": 42,
-        "wins": 309,
-        "losses": 285,
+        "wins": 310,
+        "losses": 286,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5699530713",
+          "endedAt": 1797387316320,
+          "durationSec": 1441,
+          "champion": "Shyvana",
+          "win": false,
+          "kills": 2,
+          "deaths": 0,
+          "assists": 2
+        },
+        {
+          "id": "NA1_5699521367",
+          "endedAt": 1797385544768,
+          "durationSec": 933,
+          "champion": "Shyvana",
+          "win": true,
+          "kills": 2,
+          "deaths": 0,
+          "assists": 2
+        },
         {
           "id": "NA1_5699494309",
           "endedAt": 1797384261846,
@@ -45,40 +65,20 @@
           "kills": 8,
           "deaths": 1,
           "assists": 6
-        },
-        {
-          "id": "NA1_5699093272",
-          "endedAt": 1797313965909,
-          "durationSec": 1548,
-          "champion": "Yone",
-          "win": false,
-          "kills": 5,
-          "deaths": 5,
-          "assists": 1
-        },
-        {
-          "id": "NA1_5699075764",
-          "endedAt": 1797312104879,
-          "durationSec": 1694,
-          "champion": "MonkeyKing",
-          "win": false,
-          "kills": 5,
-          "deaths": 6,
-          "assists": 8
         }
       ]
     },
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 199,
+      "level": 200,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 99,
-        "wins": 201,
-        "losses": 195,
+        "lp": 76,
+        "wins": 202,
+        "losses": 197,
         "hotStreak": false
       },
       "recent": []
