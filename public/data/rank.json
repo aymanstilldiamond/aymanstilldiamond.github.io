@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-17T01:56:48.787Z",
+  "fetchedAt": "2026-12-18T09:30:01.376Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 324,
+      "level": 325,
       "profileIconId": 6792,
       "solo": {
         "tier": "DIAMOND",
@@ -76,9 +76,9 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 76,
+        "lp": 55,
         "wins": 202,
-        "losses": 197,
+        "losses": 198,
         "hotStreak": false
       },
       "recent": []
