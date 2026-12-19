@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T23:54:15.809Z",
+  "fetchedAt": "2026-12-19T05:04:20.342Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,52 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 42,
-        "wins": 314,
-        "losses": 290,
+        "lp": 46,
+        "wins": 316,
+        "losses": 292,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5701302876",
+          "endedAt": 1797645861611,
+          "durationSec": 1880,
+          "champion": "MasterYi",
+          "win": false,
+          "kills": 7,
+          "deaths": 4,
+          "assists": 12
+        },
+        {
+          "id": "NA1_5701268720",
+          "endedAt": 1797643360553,
+          "durationSec": 1693,
+          "champion": "MasterYi",
+          "win": true,
+          "kills": 8,
+          "deaths": 3,
+          "assists": 9
+        },
+        {
+          "id": "NA1_5701251905",
+          "endedAt": 1797640034445,
+          "durationSec": 1496,
+          "champion": "MasterYi",
+          "win": false,
+          "kills": 6,
+          "deaths": 8,
+          "assists": 5
+        },
+        {
+          "id": "NA1_5701236798",
+          "endedAt": 1797638196317,
+          "durationSec": 1572,
+          "champion": "MasterYi",
+          "win": true,
+          "kills": 4,
+          "deaths": 2,
+          "assists": 9
+        },
         {
           "id": "NA1_5701205197",
           "endedAt": 1797635690286,
@@ -25,46 +65,6 @@
           "kills": 3,
           "deaths": 9,
           "assists": 5
-        },
-        {
-          "id": "NA1_5701195750",
-          "endedAt": 1797632690562,
-          "durationSec": 1330,
-          "champion": "XinZhao",
-          "win": true,
-          "kills": 4,
-          "deaths": 5,
-          "assists": 9
-        },
-        {
-          "id": "NA1_5701180187",
-          "endedAt": 1797631115766,
-          "durationSec": 914,
-          "champion": "MasterYi",
-          "win": false,
-          "kills": 0,
-          "deaths": 3,
-          "assists": 0
-        },
-        {
-          "id": "NA1_5699981300",
-          "endedAt": 1797457590172,
-          "durationSec": 1852,
-          "champion": "Yasuo",
-          "win": false,
-          "kills": 17,
-          "deaths": 6,
-          "assists": 6
-        },
-        {
-          "id": "NA1_5699968277",
-          "endedAt": 1797455376068,
-          "durationSec": 1443,
-          "champion": "Yasuo",
-          "win": true,
-          "kills": 4,
-          "deaths": 2,
-          "assists": 11
         }
       ]
     },
