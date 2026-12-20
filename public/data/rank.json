@@ -1,21 +1,51 @@
 {
-  "fetchedAt": "2026-12-19T05:04:20.342Z",
+  "fetchedAt": "2026-12-20T01:53:42.724Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 325,
+      "level": 326,
       "profileIconId": 6792,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 46,
+        "lp": 0,
         "wins": 316,
-        "losses": 292,
+        "losses": 295,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5701930063",
+          "endedAt": 1797731336337,
+          "durationSec": 1644,
+          "champion": "XinZhao",
+          "win": false,
+          "kills": 8,
+          "deaths": 6,
+          "assists": 2
+        },
+        {
+          "id": "NA1_5701884435",
+          "endedAt": 1797727149536,
+          "durationSec": 1617,
+          "champion": "XinZhao",
+          "win": false,
+          "kills": 4,
+          "deaths": 5,
+          "assists": 5
+        },
+        {
+          "id": "NA1_5701877788",
+          "endedAt": 1797725340275,
+          "durationSec": 1371,
+          "champion": "MasterYi",
+          "win": false,
+          "kills": 2,
+          "deaths": 3,
+          "assists": 1
+        },
         {
           "id": "NA1_5701302876",
           "endedAt": 1797645861611,
@@ -35,36 +65,6 @@
           "kills": 8,
           "deaths": 3,
           "assists": 9
-        },
-        {
-          "id": "NA1_5701251905",
-          "endedAt": 1797640034445,
-          "durationSec": 1496,
-          "champion": "MasterYi",
-          "win": false,
-          "kills": 6,
-          "deaths": 8,
-          "assists": 5
-        },
-        {
-          "id": "NA1_5701236798",
-          "endedAt": 1797638196317,
-          "durationSec": 1572,
-          "champion": "MasterYi",
-          "win": true,
-          "kills": 4,
-          "deaths": 2,
-          "assists": 9
-        },
-        {
-          "id": "NA1_5701205197",
-          "endedAt": 1797635690286,
-          "durationSec": 2171,
-          "champion": "MasterYi",
-          "win": true,
-          "kills": 3,
-          "deaths": 9,
-          "assists": 5
         }
       ]
     },
