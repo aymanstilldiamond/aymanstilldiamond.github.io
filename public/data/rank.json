@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:29:39.447Z",
+  "fetchedAt": "2026-12-20T18:49:56.036Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,32 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 0,
-        "wins": 316,
-        "losses": 295,
+        "lp": 19,
+        "wins": 317,
+        "losses": 296,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5702330242",
+          "endedAt": 1797789974468,
+          "durationSec": 1878,
+          "champion": "Viego",
+          "win": true,
+          "kills": 10,
+          "deaths": 1,
+          "assists": 5
+        },
+        {
+          "id": "NA1_5702320276",
+          "endedAt": 1797787849118,
+          "durationSec": 1835,
+          "champion": "Shyvana",
+          "win": false,
+          "kills": 3,
+          "deaths": 2,
+          "assists": 4
+        },
         {
           "id": "NA1_5701930063",
           "endedAt": 1797731336337,
@@ -45,26 +65,6 @@
           "kills": 2,
           "deaths": 3,
           "assists": 1
-        },
-        {
-          "id": "NA1_5701302876",
-          "endedAt": 1797645861611,
-          "durationSec": 1880,
-          "champion": "MasterYi",
-          "win": false,
-          "kills": 7,
-          "deaths": 4,
-          "assists": 12
-        },
-        {
-          "id": "NA1_5701268720",
-          "endedAt": 1797643360553,
-          "durationSec": 1693,
-          "champion": "MasterYi",
-          "win": true,
-          "kills": 8,
-          "deaths": 3,
-          "assists": 9
         }
       ]
     },
