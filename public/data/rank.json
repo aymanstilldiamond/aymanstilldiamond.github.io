@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T07:02:12.359Z",
+  "fetchedAt": "2026-12-22T14:58:02.927Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,42 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 57,
-        "wins": 319,
-        "losses": 296,
-        "hotStreak": true
+        "lp": 35,
+        "wins": 320,
+        "losses": 298,
+        "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5703454626",
+          "endedAt": 1797927247256,
+          "durationSec": 1788,
+          "champion": "Viego",
+          "win": false,
+          "kills": 9,
+          "deaths": 6,
+          "assists": 6
+        },
+        {
+          "id": "NA1_5703443335",
+          "endedAt": 1797925108480,
+          "durationSec": 1902,
+          "champion": "Viego",
+          "win": false,
+          "kills": 9,
+          "deaths": 7,
+          "assists": 6
+        },
+        {
+          "id": "NA1_5703422266",
+          "endedAt": 1797922955230,
+          "durationSec": 1949,
+          "champion": "Viego",
+          "win": true,
+          "kills": 22,
+          "deaths": 3,
+          "assists": 9
+        },
         {
           "id": "NA1_5703400949",
           "endedAt": 1797920771955,
@@ -35,50 +65,20 @@
           "kills": 11,
           "deaths": 4,
           "assists": 4
-        },
-        {
-          "id": "NA1_5702330242",
-          "endedAt": 1797789974468,
-          "durationSec": 1878,
-          "champion": "Viego",
-          "win": true,
-          "kills": 10,
-          "deaths": 1,
-          "assists": 5
-        },
-        {
-          "id": "NA1_5702320276",
-          "endedAt": 1797787849118,
-          "durationSec": 1835,
-          "champion": "Shyvana",
-          "win": false,
-          "kills": 3,
-          "deaths": 2,
-          "assists": 4
-        },
-        {
-          "id": "NA1_5701930063",
-          "endedAt": 1797731336337,
-          "durationSec": 1644,
-          "champion": "XinZhao",
-          "win": false,
-          "kills": 8,
-          "deaths": 6,
-          "assists": 2
         }
       ]
     },
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 203,
+      "level": 204,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 93,
-        "wins": 211,
-        "losses": 206,
+        "lp": 63,
+        "wins": 213,
+        "losses": 209,
         "hotStreak": false
       },
       "recent": []
