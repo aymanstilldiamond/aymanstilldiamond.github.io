@@ -1,21 +1,31 @@
 {
-  "fetchedAt": "2026-12-22T14:58:02.927Z",
+  "fetchedAt": "2026-12-22T20:50:12.943Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 326,
+      "level": 327,
       "profileIconId": 6792,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 35,
+        "lp": 14,
         "wins": 320,
-        "losses": 298,
+        "losses": 299,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5703634113",
+          "endedAt": 1797971010090,
+          "durationSec": 1393,
+          "champion": "Viego",
+          "win": false,
+          "kills": 2,
+          "deaths": 4,
+          "assists": 0
+        },
         {
           "id": "NA1_5703454626",
           "endedAt": 1797927247256,
@@ -55,16 +65,6 @@
           "kills": 22,
           "deaths": 2,
           "assists": 10
-        },
-        {
-          "id": "NA1_5703367276",
-          "endedAt": 1797918253656,
-          "durationSec": 2216,
-          "champion": "Viego",
-          "win": true,
-          "kills": 11,
-          "deaths": 4,
-          "assists": 4
         }
       ]
     },
