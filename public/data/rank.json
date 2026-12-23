@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T20:50:12.943Z",
+  "fetchedAt": "2026-12-23T01:21:18.086Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,22 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 14,
-        "wins": 320,
+        "lp": 33,
+        "wins": 321,
         "losses": 299,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5703779159",
+          "endedAt": 1797988216328,
+          "durationSec": 947,
+          "champion": "Viego",
+          "win": true,
+          "kills": 8,
+          "deaths": 0,
+          "assists": 5
+        },
         {
           "id": "NA1_5703634113",
           "endedAt": 1797971010090,
@@ -55,16 +65,6 @@
           "kills": 22,
           "deaths": 3,
           "assists": 9
-        },
-        {
-          "id": "NA1_5703400949",
-          "endedAt": 1797920771955,
-          "durationSec": 2277,
-          "champion": "Viego",
-          "win": true,
-          "kills": 22,
-          "deaths": 2,
-          "assists": 10
         }
       ]
     },
