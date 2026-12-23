@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T01:21:18.086Z",
+  "fetchedAt": "2026-12-23T07:50:43.113Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,42 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 33,
-        "wins": 321,
-        "losses": 299,
+        "lp": 10,
+        "wins": 322,
+        "losses": 301,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5703868437",
+          "endedAt": 1797996328035,
+          "durationSec": 1188,
+          "champion": "Shyvana",
+          "win": false,
+          "kills": 0,
+          "deaths": 2,
+          "assists": 2
+        },
+        {
+          "id": "NA1_5703813986",
+          "endedAt": 1797991977808,
+          "durationSec": 1676,
+          "champion": "Viego",
+          "win": false,
+          "kills": 9,
+          "deaths": 5,
+          "assists": 2
+        },
+        {
+          "id": "NA1_5703796982",
+          "endedAt": 1797989695590,
+          "durationSec": 912,
+          "champion": "Viego",
+          "win": true,
+          "kills": 5,
+          "deaths": 0,
+          "assists": 4
+        },
         {
           "id": "NA1_5703779159",
           "endedAt": 1797988216328,
@@ -35,50 +65,20 @@
           "kills": 2,
           "deaths": 4,
           "assists": 0
-        },
-        {
-          "id": "NA1_5703454626",
-          "endedAt": 1797927247256,
-          "durationSec": 1788,
-          "champion": "Viego",
-          "win": false,
-          "kills": 9,
-          "deaths": 6,
-          "assists": 6
-        },
-        {
-          "id": "NA1_5703443335",
-          "endedAt": 1797925108480,
-          "durationSec": 1902,
-          "champion": "Viego",
-          "win": false,
-          "kills": 9,
-          "deaths": 7,
-          "assists": 6
-        },
-        {
-          "id": "NA1_5703422266",
-          "endedAt": 1797922955230,
-          "durationSec": 1949,
-          "champion": "Viego",
-          "win": true,
-          "kills": 22,
-          "deaths": 3,
-          "assists": 9
         }
       ]
     },
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 204,
+      "level": 205,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 63,
-        "wins": 213,
-        "losses": 209,
+        "lp": 94,
+        "wins": 217,
+        "losses": 211,
         "hotStreak": false
       },
       "recent": []
