@@ -1,84 +1,84 @@
 {
-  "fetchedAt": "2026-12-23T15:46:10.121Z",
+  "fetchedAt": "2026-12-24T08:47:18.273Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 327,
+      "level": 328,
       "profileIconId": 6792,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 10,
-        "wins": 322,
-        "losses": 301,
+        "lp": 18,
+        "wins": 326,
+        "losses": 305,
         "hotStreak": false
       },
       "recent": [
         {
-          "id": "NA1_5703868437",
-          "endedAt": 1797996328035,
-          "durationSec": 1188,
+          "id": "NA1_5704602384",
+          "endedAt": 1798093180796,
+          "durationSec": 1738,
           "champion": "Shyvana",
           "win": false,
-          "kills": 0,
-          "deaths": 2,
-          "assists": 2
-        },
-        {
-          "id": "NA1_5703813986",
-          "endedAt": 1797991977808,
-          "durationSec": 1676,
-          "champion": "Viego",
-          "win": false,
-          "kills": 9,
+          "kills": 3,
           "deaths": 5,
-          "assists": 2
-        },
-        {
-          "id": "NA1_5703796982",
-          "endedAt": 1797989695590,
-          "durationSec": 912,
-          "champion": "Viego",
-          "win": true,
-          "kills": 5,
-          "deaths": 0,
           "assists": 4
         },
         {
-          "id": "NA1_5703779159",
-          "endedAt": 1797988216328,
-          "durationSec": 947,
-          "champion": "Viego",
+          "id": "NA1_5704581447",
+          "endedAt": 1798090639257,
+          "durationSec": 980,
+          "champion": "Shyvana",
           "win": true,
-          "kills": 8,
-          "deaths": 0,
-          "assists": 5
+          "kills": 7,
+          "deaths": 3,
+          "assists": 3
         },
         {
-          "id": "NA1_5703634113",
-          "endedAt": 1797971010090,
-          "durationSec": 1393,
-          "champion": "Viego",
+          "id": "NA1_5704559986",
+          "endedAt": 1798089292248,
+          "durationSec": 1685,
+          "champion": "Shyvana",
+          "win": true,
+          "kills": 10,
+          "deaths": 3,
+          "assists": 12
+        },
+        {
+          "id": "NA1_5704528224",
+          "endedAt": 1798087350729,
+          "durationSec": 1795,
+          "champion": "XinZhao",
           "win": false,
-          "kills": 2,
-          "deaths": 4,
-          "assists": 0
+          "kills": 14,
+          "deaths": 7,
+          "assists": 7
+        },
+        {
+          "id": "NA1_5704491709",
+          "endedAt": 1798085230114,
+          "durationSec": 1894,
+          "champion": "XinZhao",
+          "win": true,
+          "kills": 7,
+          "deaths": 7,
+          "assists": 14
         }
       ]
     },
     "amongusly": {
       "gameName": "Amongusly",
       "tagLine": "111",
-      "level": 205,
+      "level": 206,
       "profileIconId": 907,
       "solo": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 32,
-        "wins": 218,
-        "losses": 211,
+        "lp": 2,
+        "wins": 220,
+        "losses": 214,
         "hotStreak": false
       },
       "recent": []
