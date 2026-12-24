@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T08:47:18.273Z",
+  "fetchedAt": "2026-12-24T21:32:35.733Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,32 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 18,
-        "wins": 326,
-        "losses": 305,
+        "lp": 19,
+        "wins": 327,
+        "losses": 306,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5704899058",
+          "endedAt": 1798147952106,
+          "durationSec": 1705,
+          "champion": "Shyvana",
+          "win": true,
+          "kills": 3,
+          "deaths": 1,
+          "assists": 7
+        },
+        {
+          "id": "NA1_5704842010",
+          "endedAt": 1798141054360,
+          "durationSec": 1949,
+          "champion": "Shyvana",
+          "win": false,
+          "kills": 6,
+          "deaths": 6,
+          "assists": 10
+        },
         {
           "id": "NA1_5704602384",
           "endedAt": 1798093180796,
@@ -45,26 +65,6 @@
           "kills": 10,
           "deaths": 3,
           "assists": 12
-        },
-        {
-          "id": "NA1_5704528224",
-          "endedAt": 1798087350729,
-          "durationSec": 1795,
-          "champion": "XinZhao",
-          "win": false,
-          "kills": 14,
-          "deaths": 7,
-          "assists": 7
-        },
-        {
-          "id": "NA1_5704491709",
-          "endedAt": 1798085230114,
-          "durationSec": 1894,
-          "champion": "XinZhao",
-          "win": true,
-          "kills": 7,
-          "deaths": 7,
-          "assists": 14
         }
       ]
     },
@@ -76,10 +76,10 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 2,
-        "wins": 220,
+        "lp": 40,
+        "wins": 222,
         "losses": 214,
-        "hotStreak": false
+        "hotStreak": true
       },
       "recent": []
     }
