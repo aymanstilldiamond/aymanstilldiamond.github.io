@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T21:32:35.733Z",
+  "fetchedAt": "2026-12-25T01:49:37.009Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -10,12 +10,52 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 19,
-        "wins": 327,
-        "losses": 306,
+        "lp": 15,
+        "wins": 329,
+        "losses": 308,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5704947591",
+          "endedAt": 1798155586562,
+          "durationSec": 1783,
+          "champion": "Viego",
+          "win": false,
+          "kills": 12,
+          "deaths": 2,
+          "assists": 0
+        },
+        {
+          "id": "NA1_5704942179",
+          "endedAt": 1798153532788,
+          "durationSec": 1553,
+          "champion": "Shyvana",
+          "win": false,
+          "kills": 2,
+          "deaths": 3,
+          "assists": 3
+        },
+        {
+          "id": "NA1_5704927974",
+          "endedAt": 1798151554663,
+          "durationSec": 1725,
+          "champion": "Viego",
+          "win": true,
+          "kills": 4,
+          "deaths": 3,
+          "assists": 8
+        },
+        {
+          "id": "NA1_5704913223",
+          "endedAt": 1798149593642,
+          "durationSec": 1102,
+          "champion": "Shyvana",
+          "win": true,
+          "kills": 4,
+          "deaths": 0,
+          "assists": 4
+        },
         {
           "id": "NA1_5704899058",
           "endedAt": 1798147952106,
@@ -25,46 +65,6 @@
           "kills": 3,
           "deaths": 1,
           "assists": 7
-        },
-        {
-          "id": "NA1_5704842010",
-          "endedAt": 1798141054360,
-          "durationSec": 1949,
-          "champion": "Shyvana",
-          "win": false,
-          "kills": 6,
-          "deaths": 6,
-          "assists": 10
-        },
-        {
-          "id": "NA1_5704602384",
-          "endedAt": 1798093180796,
-          "durationSec": 1738,
-          "champion": "Shyvana",
-          "win": false,
-          "kills": 3,
-          "deaths": 5,
-          "assists": 4
-        },
-        {
-          "id": "NA1_5704581447",
-          "endedAt": 1798090639257,
-          "durationSec": 980,
-          "champion": "Shyvana",
-          "win": true,
-          "kills": 7,
-          "deaths": 3,
-          "assists": 3
-        },
-        {
-          "id": "NA1_5704559986",
-          "endedAt": 1798089292248,
-          "durationSec": 1685,
-          "champion": "Shyvana",
-          "win": true,
-          "kills": 10,
-          "deaths": 3,
-          "assists": 12
         }
       ]
     },
