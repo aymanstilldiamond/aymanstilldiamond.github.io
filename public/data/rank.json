@@ -1,21 +1,41 @@
 {
-  "fetchedAt": "2026-12-25T21:36:33.477Z",
+  "fetchedAt": "2026-12-26T01:46:07.795Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
       "gameName": "Feymanxop",
       "tagLine": "NA2",
-      "level": 328,
+      "level": 329,
       "profileIconId": 6792,
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 19,
-        "wins": 330,
-        "losses": 309,
+        "lp": 0,
+        "wins": 331,
+        "losses": 310,
         "hotStreak": false
       },
       "recent": [
+        {
+          "id": "NA1_5705488908",
+          "endedAt": 1798238185927,
+          "durationSec": 1995,
+          "champion": "Hecarim",
+          "win": false,
+          "kills": 11,
+          "deaths": 5,
+          "assists": 13
+        },
+        {
+          "id": "NA1_5705459655",
+          "endedAt": 1798235641537,
+          "durationSec": 2056,
+          "champion": "Hecarim",
+          "win": true,
+          "kills": 16,
+          "deaths": 6,
+          "assists": 17
+        },
         {
           "id": "NA1_5705444593",
           "endedAt": 1798233267617,
@@ -45,26 +65,6 @@
           "kills": 12,
           "deaths": 2,
           "assists": 0
-        },
-        {
-          "id": "NA1_5704942179",
-          "endedAt": 1798153532788,
-          "durationSec": 1553,
-          "champion": "Shyvana",
-          "win": false,
-          "kills": 2,
-          "deaths": 3,
-          "assists": 3
-        },
-        {
-          "id": "NA1_5704927974",
-          "endedAt": 1798151554663,
-          "durationSec": 1725,
-          "champion": "Viego",
-          "win": true,
-          "kills": 4,
-          "deaths": 3,
-          "assists": 8
         }
       ]
     },
@@ -76,9 +76,9 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 73,
-        "wins": 224,
-        "losses": 219,
+        "lp": 29,
+        "wins": 225,
+        "losses": 222,
         "hotStreak": false
       },
       "recent": []
