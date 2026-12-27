@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T02:32:47.701Z",
+  "fetchedAt": "2026-12-27T09:26:56.954Z",
   "ddragonVersion": "16.24.1",
   "players": {
     "ayman": {
@@ -76,8 +76,8 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 1,
-        "wins": 233,
+        "lp": 39,
+        "wins": 235,
         "losses": 231,
         "hotStreak": true
       },
